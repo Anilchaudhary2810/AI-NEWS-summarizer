@@ -30,7 +30,11 @@ def load_langgraph_agenticai_app():
     elif selected_usecase == "AI News":
         user_message = None
     else:
-        user_message = st.chat_input("Enter your message:")
+        placeholder = "Ask anything..." if selected_usecase == "Basic Chatbot" else "Ask with web context..."
+        user_message = st.chat_input(placeholder)
+
+    if selected_usecase == "AI News":
+        st.info("Use the sidebar controls and click `Generate AI News Summary`.")
 
     if user_message:
         try:

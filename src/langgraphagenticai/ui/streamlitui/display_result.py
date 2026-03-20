@@ -9,6 +9,12 @@ class DisplayResultStreamlit:
         self.user_message = user_message
         self.user_controls = user_controls or {}
 
+    @staticmethod
+    def _render_source_table(source_breakdown: dict):
+        rows = [{"source": key, "count": value} for key, value in source_breakdown.items()]
+        rows = sorted(rows, key=lambda item: item["count"], reverse=True)
+        st.dataframe(rows, use_container_width=True, hide_index=True)
+
     def display_result_on_ui(self):
         usecase = self.usecase
         graph = self.graph
@@ -55,45 +61,59 @@ class DisplayResultStreamlit:
             filename = result.get("filename")
             data_filename = result.get("data_filename")
             source_breakdown = result.get("source_breakdown", {})
+            total_articles = result.get("total_articles", 0)
 
-            if summary:
-                st.markdown(summary, unsafe_allow_html=True)
-            elif filename:
-                try:
-                    with open(filename, "r", encoding="utf-8") as file:
-                        st.markdown(file.read(), unsafe_allow_html=True)
-                except FileNotFoundError:
-                    st.error(f"News was not generated or file not found: {filename}")
-            else:
-                st.error("No summary was generated. Please try again with different filters.")
+            info_col_1, info_col_2, info_col_3 = st.columns(3)
+            info_col_1.metric("Articles Processed", total_articles)
+            info_col_2.metric("Unique Sources", len(source_breakdown))
+            info_col_3.metric("Timeframe", news_config["frequency"].capitalize())
 
-            if source_breakdown:
-                st.subheader("Source Coverage")
-                st.json(source_breakdown)
+            with st.expander("Current Filters", expanded=False):
+                st.json(news_config)
 
-            if filename:
-                try:
-                    with open(filename, "r", encoding="utf-8") as file:
-                        st.download_button(
-                            label="Download Markdown Summary",
-                            data=file.read(),
-                            file_name=filename.split("/")[-1],
-                            mime="text/markdown",
-                        )
-                except Exception:
-                    pass
+            tab_summary, tab_sources, tab_downloads = st.tabs(["Summary", "Sources", "Downloads"])
 
-            if data_filename:
-                try:
-                    with open(data_filename, "r", encoding="utf-8") as file:
-                        st.download_button(
-                            label="Download JSON Data",
-                            data=file.read(),
-                            file_name=data_filename.split("/")[-1],
-                            mime="application/json",
-                        )
-                except Exception:
-                    pass
+            with tab_summary:
+                if summary:
+                    st.markdown(summary, unsafe_allow_html=True)
+                elif filename:
+                    try:
+                        with open(filename, "r", encoding="utf-8") as file:
+                            st.markdown(file.read(), unsafe_allow_html=True)
+                    except FileNotFoundError:
+                        st.error(f"News was not generated or file not found: {filename}")
+                else:
+                    st.error("No summary was generated. Please try again with different filters.")
 
-            if result.get("total_articles") is not None:
-                st.caption(f"Processed {result['total_articles']} articles after filtering.")
+            with tab_sources:
+                if source_breakdown:
+                    self._render_source_table(source_breakdown)
+                else:
+                    st.info("No source breakdown available.")
+
+            with tab_downloads:
+                if filename:
+                    try:
+                        with open(filename, "r", encoding="utf-8") as file:
+                            st.download_button(
+                                label="Download Markdown Summary",
+                                data=file.read(),
+                                file_name=filename.split("/")[-1],
+                                mime="text/markdown",
+                                use_container_width=True,
+                            )
+                    except Exception:
+                        st.warning("Could not prepare markdown download.")
+
+                if data_filename:
+                    try:
+                        with open(data_filename, "r", encoding="utf-8") as file:
+                            st.download_button(
+                                label="Download JSON Data",
+                                data=file.read(),
+                                file_name=data_filename.split("/")[-1],
+                                mime="application/json",
+                                use_container_width=True,
+                            )
+                    except Exception:
+                        st.warning("Could not prepare JSON download.")

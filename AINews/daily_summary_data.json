@@ -1,268 +1,93 @@
 {
   "frequency": "daily",
-  "generated_at": "2026-03-20T06:12:17.887551Z",
-  "total_articles": 28,
+  "generated_at": "2026-03-20T06:24:18.443942Z",
+  "total_articles": 8,
   "source_breakdown": {
-    "markets.ft.com": 2,
-    "pitchbook.com": 2,
-    "agfundernews.com": 1,
-    "techcrunch.com": 2,
-    "foxnews.com": 1,
-    "hitconsultant.net": 2,
     "researchprofessionalnews.com": 1,
-    "mezha.net": 1,
     "latestly.com": 1,
-    "itnews.com.au": 2,
-    "mediapost.com": 1,
-    "breakingthenews.net": 1,
-    "bitcoinke.io": 1,
-    "marketbeat.com": 2,
-    "politico.com": 1,
-    "developingtelecoms.com": 1,
-    "modernhealthcare.com": 1,
     "wsj.com": 1,
-    "tradingview.com": 1,
+    "agfundernews.com": 1,
+    "politico.com": 1,
     "telecomreseller.com": 1,
-    "cnbc.com": 1,
-    "incrypted.com": 1
+    "mediapost.com": 1,
+    "mezha.net": 1
   },
   "config": {
     "frequency": "daily",
     "geography": "India",
     "focus_topics": [
-      "Robotics",
       "Startups and Funding"
     ],
-    "max_results": 28,
-    "summary_style": "Concise Bullet Digest",
+    "max_results": 8,
+    "summary_style": "Analyst Brief",
     "deduplicate": true,
     "include_domains": "",
     "exclude_domains": ""
   },
   "articles": [
     {
-      "title": "Hyperscale Data Launches Omnipresent Robotics \u2013 Company Announcement - Financial Times",
-      "content": "(NYSE American: GPUS), an artificial intelligence (\"**AI**\") data center company anchored by Bitcoin (\"**Hyperscale Data**\" or the \"**Company**\"), today announced that the Company presently believes that its wholly owned subsidiary, Omnipresent Robotics, LLC (\"**Omnipresent Robotics**\"), will become fully operational and commence commercial deployment across the United States in June of 2026. After discussions with certain third parties, the Company anticipates that Omnipresent Robotics will enter the commercialization phase within approximately three months of the date of this press release, with initial deployments and customer engagements beginning in key verticals including hospitality, security, and enterprise automation to follow thereafter. \"We have identified certain companies that could, once executed agreements with these entities are in place, lead to Omnipresent Robotics becoming a practical, revenue-generating robotics company in the real-world environment,\" said Milton \"Todd\" Ault III, Executive Chairman of Hyperscale Data. \"In the coming weeks, we expect to announce additional strategic developments at our Michigan data center, including initiatives involving robotics,\" Mr. Ault continued.",
-      "url": "https://markets.ft.com/data/announce/detail?dockey=600-202603190600PR_NEWS_USPRX____SF14222-1",
-      "published_date": "Thu, 19 Mar 2026 10:00:00 GMT",
-      "score": 0.99486035,
-      "domain": "markets.ft.com"
-    },
-    {
-      "title": "Firstsource Introduces Intelligence That Operates \u2013 Company Announcement - Financial Times",
-      "content": "NEW YORK and MUMBAI,\u00a0India, March 19, 2026 /PRNewswire/ -- Firstsource Solutions Limited (NSE: FSL) (BSE: 532809), an RP-Sanjiv Goenka Group company, today launched **Intelligence That Operates,** a full-stack, agent-first operating model to design, build, and run AI-powered enterprise operations \u2014 with outcomes underwritten, not promised. What stands out with Intelligence That Operates is the shift from fragmented delivery to a unified, full-stack model where one partner designs, builds, and runs AI in production with outcomes on the line. Intelligence That Operates reflects how we have experienced this partnership \u2014 and it is the kind of operating model that regulated, outcomes-driven organizations like ours need from a partner right now.\". With a operations across the US, UK, India, Philippines, Mexico, Romania, Turkey, Trinidad & Tobago, South Africa, and Australia, Firstsource combines twenty-five years of domain expertise with an agent-first delivery model to design, build and operate intelligence enterprise operations. Under its Intelligence That Operates model, Firstsource underwrites outcomes \u2014 not effort \u2014 turning deep domain intelligence into compounding operational advantage for the world's most regulated industries.",
-      "url": "https://markets.ft.com/data/announce/detail?dockey=600-202603191313PR_NEWS_EURO_ND__EN14721-1",
-      "published_date": "Thu, 19 Mar 2026 17:13:00 GMT",
-      "score": 0.9079672,
-      "domain": "markets.ft.com"
-    },
-    {
-      "title": "Q4 2025 Robotics & Physical AI VC Trends - PitchBook",
-      "content": "# Robotics & Physical AI VC Trends. **Robotics VC stayed strong in 2025 as defense and industrial automation led investment**. Robotics venture capital remained strong in 2025, even as the broader VC market normalized. *Industrial and defense robotics led Q4 2025 funding, while software and AI remained strong. Defense & security robotics led all segments by capital invested, fueled in large part by uncrewed aerial systems, while industrial robotics also posted meaningful growth as automation adoption accelerated across manufacturing and hazardous environments. | Robotics & physical AI VC deal summary | 27 |. * Robotics & Physical AI VC Trends. The Q4 2025 Advanced Computing PE and VC Trends report provides in-depth analysis of industry trends and evolving PE and VC investment strategies, including deals data and maps of key PE- and VC-backed companies and investors. The Q4 2025 Construction & Engineering Report provides in-depth analysis of industry trends and evolving PE investment strategies, including deals data and maps of key PE-backed companies and investors.",
-      "url": "https://pitchbook.com/news/reports/q4-2025-robotics-physical-ai-vc-trends",
-      "published_date": "Thu, 19 Mar 2026 20:51:20 GMT",
-      "score": 0.64957863,
-      "domain": "pitchbook.com"
-    },
-    {
-      "title": "AgriFood Signals: Solugen nabs $36m for nitrogen fertilizer, Corteva & Resurrect Bio partner, the 'Wikipedia' of farming - AgFunderNews",
-      "content": "# AgriFood Signals: Solugen nabs $36m for nitrogen fertilizer, Corteva & Resurrect Bio partner, the \u2018Wikipedia\u2019 of farming. #### **Funding news**. \ud83c\udde8\ud83c\udde6 Solugen raises $50M to scale organic nitrogen fertilizer production in Canada *iGrow News*. \ud83c\uddfa\ud83c\uddf8 Precision spraying startup AgZen nets $10m Series B. \ud83c\uddee\ud83c\uddf3 Peak XV joins $6.3m pre-series A for India\u2019s Newtrace *Tech in Asia*. \ud83c\uddfa\ud83c\uddf8 MISUMI partners with Oishii to supply Fictiv automation for vertical farms *The Robot Report*. \ud83c\uddfa\ud83c\uddf8 Corteva partners with Resurrect Bio to use AI gene editing to develop disease-resistant corn *AgTech Navigator*. \ud83c\uddfa\ud83c\uddf8 Ingredion leverages AI to advance ingredient discovery *Food Dive*. #### **People news**. \ud83c\uddfa\ud83c\uddf8 Carbon Robotics appoints chief financial officer, announces significant growth milestone *Business Wire*. #### **Other news**. \ud83c\udde8\ud83c\udded Syngenta builds world-leading research center for agricultural bioscience \u2013 powered by advanced technology and AI *Agribusiness Global*. #### \ud83c\udfa5 Ag\u2019s new toolkit: AI, genomics, and robotics converge at World Agri-Tech.",
-      "url": "https://agfundernews.com/agrifood-signals-solugen-nabs-36m-for-nitrogen-fertilizer-corteva-resurrect-bio-partner-the-wikipedia-of-farming",
-      "published_date": "Thu, 19 Mar 2026 19:04:14 GMT",
-      "score": 0.45713672,
-      "domain": "agfundernews.com"
-    },
-    {
-      "title": "Bluesky announces $100M Series B after CEO transition - TechCrunch",
-      "content": "Social network Bluesky is gearing up for big changes with today\u2019s news that the company raised $100 million in Series B funding. This round follows Bluesky\u2019s $15 million Series A, led by Blockchain Capital, closed in 2024, and its $8 million seed round from Neo and other angel investors the year prior. Its ecosystem of apps that work on the AT protocol (also known as atproto) and interoperate with one another has also grown, from startups like the video app Skylight or Instagram alternative Flashes to larger companies like Flipboard, which has been building an open social app, Surf. The additional funds have been used to scale Bluesky\u2019s team, while the company continues to develop Bluesky\u2019s app and the underlying atproto that powers it. This technology now powers a range of apps in the larger open social ecosystem known as the Atmosphere \u2014 a network that now contains around 20 billion public records, including posts, likes, comments, and other interactions, the company said on Thursday. Apps, Apps, Bluesky, decentralized, Social, social media, Startups, Venture.",
-      "url": "https://techcrunch.com/2026/03/19/bluesky-announces-100m-series-b-after-ceo-transition/",
-      "published_date": "Thu, 19 Mar 2026 19:00:00 GMT",
-      "score": 0.3380771,
-      "domain": "techcrunch.com"
-    },
-    {
-      "title": "Wall-climbing robots swarm US Navy warships - Fox News",
-      "content": "# Fox News AI Newsletter: Wall-climbing robots swarm US Navy warships. ## Welcome to Fox News\u2019 Artificial Intelligence newsletter with the latest AI technology advancements. **TECH AT SEA:** **WATCH: wall-climbing robot swarms crawl US Navy warships as China's fleet surges** \u2013 *Fox News Digital reports on a new development in naval technology, featuring* *wall-climbing robot swarms* *that are crawling on U.S. Navy warships. **AIMING HIGH:** **FULL AUTONOMY: AI pilot technology advances towards military capability \u2013** *Merlin CEO Matt George details how the company is using artificial intelligence to enable* *military and commercial aircraft* *to operate fully autonomously on Fox Business' \u2018The Claman Countdown.\u2019*. **SHOULD I BUY?:** **Homebuyers, sellers turning to AI chatbots for advice \u2013** *Prairie Operating Co.'s Lou Basenese and real estate broker Kirsten Jordan discuss how artificial intelligence is* *impacting homebuyers and sellers* *on 'Fox Business In Depth.'*. Stay up to date on the latest AI technology advancements, and learn about the challenges and opportunities AI presents now and for the future with Fox News\u00a0here.",
-      "url": "https://www.foxnews.com/tech/ai-newsletter-wall-climbing-robots-swarm-us-navy-warships",
-      "published_date": "Thu, 19 Mar 2026 18:48:56 GMT",
-      "score": 0.28776783,
-      "domain": "foxnews.com"
-    },
-    {
-      "title": "Startup Battlefield 200 nominations are still open - TechCrunch",
-      "content": "# TechCrunch\u00a0Startup Battlefield 200 nominations\u00a0are still\u00a0open. Nominations for\u00a0**Startup Battlefield 200**\u00a0are still open, and the arena is already filling up. At\u00a0**TechCrunch Disrupt 2026**,\u00a0hand-selected startups won\u2019t just pitch. ## Why nominate for Startup Battlefield. So is direct access to leading VCs. And\u00a0the chance to prove your startup belongs among the best. Your next breakout opportunity.* Find it at TechCrunch Disrupt 2026, where 10,000+ founders, investors, and tech leaders gather for three days of 250+ tactical sessions, powerful introductions, and market-defining innovation. ### Save up to $300 or 30% to TechCrunch Founder Summit. #### 1,000+ **founders** and investors come together at **TechCrunch Founder Summit 2026** for a full day focused on growth, execution, and real-world scaling. AI, Apps, Biotech & Health, Climate, Fintech, Fundraising, Space, Startup Battlefield, Startups, TechCrunch Disrupt 2026, Venture. TechCrunch Founder Summit 2026 delivers tactical playbooks and direct access to 1,000+ founders and investors who are building, backing, and closing.",
-      "url": "https://techcrunch.com/2026/03/19/techcrunch-startup-battlefield-200-nominations-are-still-open/",
-      "published_date": "Thu, 19 Mar 2026 15:00:00 GMT",
-      "score": 0.24508502,
-      "domain": "techcrunch.com"
-    },
-    {
-      "title": "Imperative Care Secures $100M to Automate Stroke Treatment, Develop Endovascular Robotics Platform - HIT Consultant",
-      "content": "# Imperative Care Secures $100M to Automate Stroke Treatment, Develop Endovascular Robotics Platform. * **The Financing:** Imperative Care, a commercial-stage medical technology company, has closed an oversubscribed $100M convertible note financing round. * **The Next Frontier (Robotics):** While a portion of the $100M will fuel the continued commercialization of their existing portfolio, a critical chunk is earmarked for the development of the Telos robotic platform. Currently in development, Telos is an endovascular robotic system designed to bring greater precision and standardization to stroke and vascular procedures. Furthermore, the addition of Dr. Evan Melrose (CEO of Elevage Medical Technologies) to the Board of Directors signals a serious commitment to navigating the complex regulatory and commercialization pathways required to bring heavy medical robotics to market. By standardizing the physical movements of a thrombectomy through a robotic platform like Telos, Imperative Care is laying the foundational infrastructure for a future where these procedures are more repeatable, easier to train, and potentially capable of being performed remotely via telesurgery.",
-      "url": "https://hitconsultant.net/2026/03/19/imperative-care-100m-funding-telos-endovascular-robotics-stroke/",
-      "published_date": "Thu, 19 Mar 2026 14:02:15 GMT",
-      "score": 0.22678362,
-      "domain": "hitconsultant.net"
-    },
-    {
-      "title": "Drone deals fueled VC\u2019s 139% surge into defense robotics - PitchBook",
-      "content": "# Drone deals fueled VC\u2019s 139% surge into defense robotics. Defense and security robotics attracted $8 billion in VC across 234 deals in 2025, a 139% year-over-year increase, according to PitchBook\u2019s debut Robotics & Physical AI VC Trends report. Much of defense robotics\u2019 rise is coming at the expense of logistics and warehousing, which historically has captured the lion\u2019s share of investor attention. Autonomous drones were the main driver of the surge in funding in defense robotics, raking in $6.2 billion across 169 deals on a trailing-12-month basis as investors pour capital into a market reshaped in real time by conflicts in Ukraine and the Middle East. Overall, the robotics and physical AI sector raised a record $27.6 billion across 1,009 deals in 2025, more than double the $13.7 billion invested in 2024 from 851 deals. Some of the biggest deals in Q4 were for defense and security robotics startups. Defense robotics\u2019 boom is part of a broader investment wave for autonomous systems.",
-      "url": "https://pitchbook.com/news/articles/drone-deals-fueled-vcs-139-surge-into-defense-robotics",
-      "published_date": "Thu, 19 Mar 2026 23:36:50 GMT",
-      "score": 0.21206881,
-      "domain": "pitchbook.com"
-    },
-    {
       "title": "US news roundup: 13-19 March - Research Professional News",
       "content": "# US news roundup: 13-19 March. *Image: Grace Gay for Research Professional News*. **This week: $293 million for AI projects, seismic station support and a student loan bill**. In depth:\u00a0A federal judge has ruled that all\u00a0vaccine policy\u00a0changes by US health secretary Robert F Kennedy Junior and his revamped vaccine advisory panel must be overturned, in a move hailed as a win for science-based policymaking. Full story: Block on RFK Jr vaccine changes hailed as \u2018victory for science\u2019. ### Sign in to your account. This article on Research Professional News is only available to subscribers. Sign in with your Pivot-RP or Research Professional credentials. Non-academic institution subscribers sign in here.",
       "url": "https://www.researchprofessionalnews.com/rr-news-usa-2026-3-us-news-roundup-13-19-march/",
       "published_date": "Thu, 19 Mar 2026 12:23:34 GMT",
-      "score": 0.105210535,
+      "score": 0.17050831,
       "domain": "researchprofessionalnews.com"
-    },
-    {
-      "title": "Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI - mezha.net",
-      "content": "### Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI. ### Trump praised Japan PM as she pledged to support security in the Strait of Hormuz. ### Zelensky warns Iranian strikes threaten global stability, offers Ukraine for joint security. # Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI. According to sources, Jeff Bezos is considering creating a fund totaling around $100 billion, which would acquire manufacturing companies and modernize them using artificial intelligence. Prometheus began with funding of $6.2 billion and focuses on developing advanced AI models to enhance manufacturing efficiency and engineering processes in aerospace, automotive, and other sectors. The new fund is intended to support this mission by acquiring companies that will subsequently implement these Prometheus models. * Rivian launches Mind Robotics, a new industrial AI and robotics spin-off focused on transforming operations with advanced technology and $110 million in seed funding.",
-      "url": "https://mezha.net/eng/bukvy/jeff_bezos_plans/",
-      "published_date": "Thu, 19 Mar 2026 22:36:34 GMT",
-      "score": 0.0894546,
-      "domain": "mezha.net"
     },
     {
       "title": "Technology News | \u26a1Layoffs Due to AI: Crypto.com Cuts 12% Workforce - LatestLY",
       "content": "## Technology. # \u26a1Layoffs Due to AI: Crypto.com Cuts 12% Workforce. Crypto.com has announced a 12$ workforce reduction to integrate enterprise-wide AI. CEO Kris Marszalek stated that adapting to AI is essential for survival. The move follows the USD 70 million purchase of AI.com and reflects a broader trend among firms like Block and Meta to streamline operations through automation. Goldman Sachs to Shift From Large-Scale Layoffs to Rolling Staff Reductions Starting April 2026   Tesla in Talks With Chinese Firms to Purchase USD 2.9 Billion in Solar Manufacturing Equipment: Report   OpenAI To Consolidate Desktop Ecosystem Into Unified \u2018Superapp\u2019 Merging ChatGPT, Codex, and Atlas Browser: Report   Brazil Tightens Social Media Rules for Children Under 16 to Combat Addictive and Harmful Online Content.",
       "url": "https://www.latestly.com/quickly/technology/layoffs-due-to-ai-crypto-com-cuts-12-workforce-7361035.html",
       "published_date": "Fri, 20 Mar 2026 05:25:38 GMT",
-      "score": 0.07696084,
+      "score": 0.14202973,
       "domain": "latestly.com"
-    },
-    {
-      "title": "OpenAI to buy Python toolmaker Astral - iTnews",
-      "content": "## OpenAI to buy Python toolmaker Astral ## Hacker says they compromised millions of confidential police tips ## NAB readies to scale AI-based customer interaction ## Metcash brings AI search to its B2B marketplace ## RACV sets data foundations to underpin AI in customer channels. OpenAI will acquire Python toolmaker Astral, as the ChatGPT owner looks to strengthen its portfolio against rival \u200cAnthropic and gain more share \u200cin \u200cthe artificial intelligence \u200ccoding tools market. The companies \u2060did not disclose the financial terms of the deal, but said the acquisition will bring Astral's suite \u200bof developer tools into the Microsoft-backed startup's AI coding \u2060system, Codex. Sam Altman-led OpenAI, which launched its Codex platform last year, is stepping up competition, as Anthropic has gained traction with its Claude Code tool among software developers. 5 reasons to adopt a mobile first security strategy Uncomplicate IT Service Delivery with AI Agents Getting ahead of the tech: what\u2019s next for Australian organisations in digital transformation Fintech compliance made fast and secure How to evaluate SIEM solutions Safeguarding your future Get a demo Download guide.",
-      "url": "https://www.itnews.com.au/news/openai-to-buy-python-toolmaker-astral-624445",
-      "published_date": "Thu, 19 Mar 2026 19:36:00 GMT",
-      "score": 0.060086645,
-      "domain": "itnews.com.au"
-    },
-    {
-      "title": "Why Meta's Moltbook Acquisition Changes All 03/11/2026 - MediaPost",
-      "content": "# Why Meta's Moltbook Acquisition Changes All. If you think agentic AI agents will change the web, just. Meta Platforms on Tuesday acquired Moltbook, the internet forum launched in January 2026 for artificial intelligence (AI) agents, imitating Reddit's format, where humans. Some might say it now owns and controls the bot social graph -- the infrastructure where AI agents verify the. became one of the first partners to pilot a new AI agent infrastructure launched today from FreeWheel, a Comcast company. BrightEdge also introduced \u201cAI Agent Insights,\u201d a new capability that gives brands visibility into how AI agents interact with their websites. AI Agent Insights help marketers understand the AI systems visiting their digital properties, what they do, and where they encounter technical friction, including blocked pages, broken paths, and. Combined, AI Hyper Cube and AI Agent Insights give organizations an external view of how AI platforms represent. their brands and an internal view of how AI agents access and experience their digital presence.",
-      "url": "https://www.mediapost.com/publications/article/413407/why-metas-moltbook-acquisition-changes-all.html?edition=141957",
-      "published_date": "Thu, 19 Mar 2026 15:50:27 GMT",
-      "score": 0.057918087,
-      "domain": "mediapost.com"
-    },
-    {
-      "title": "Bezos said to seek $100B for manufacturing deals - breakingthenews.net",
-      "content": "Bezos said to seek $100B AI fund for manufacturing firms - Breaking The News. # Bezos said to seek $100B AI fund for manufacturing firms. Amazon founder Jeff Bezos is in the early stages of talks to raise $100 billion for a fund focused on acquiring manufacturing firms and using artificial intelligence (AI) to improve operations, The Wall Street Journal reported on Thursday, citing people familiar with the matter. The initiative is tied to Project Prometheus, where Bezos serves as co-CEO, with the company developing AI tools for engineering and manufacturing after raising over $6 billion. ##### Google said to focus more on AI national security deals. ##### Ecolab said to near $5B CoolIT deal with KKR. Meta Platforms, Inc. announced on Thursday that it is launching an artificial intelligence (AI) support... ##### Xiaomi to invest more than $8.7B in AI in next three years. Xiaomi Corporation will invest at least $8.7 billion in developing artificial intelligence (AI) over the next three...",
-      "url": "https://breakingthenews.net/Article/Bezos-said-to-seek-dollar100B-for-manufacturing-deals/65912471",
-      "published_date": "Thu, 19 Mar 2026 19:20:00 GMT",
-      "score": 0.03904829,
-      "domain": "breakingthenews.net"
-    },
-    {
-      "title": "AI | Another Large Crypto Company Cuts 12% Workforce as it Integrates AI into Operations - BitKE",
-      "content": "# AI | Another Large Crypto Company Cuts 12% Workforce as it Integrates AI into Operations. Crypto exchange, Crypto.com, has cut roughly 12% of its workforce (~180 employees out of a ~1,500 workforce) as the company ramps up the use of artificial intelligence across its internal operations. *\u201cWe are joining the list of companies integrating enterprise-wide AI,\u201d* said Kris Marszalek, CEO of Crypto.com. Crypto.com purchased ai.com in February 2026. The layoffs also reflect a wider shift across the crypto and tech sectors, where firms are integrating AI tools to streamline processes and reduce operational costs. He said new AI tools are fundamentally changing how companies operate and could reshape organizational structures across the tech industry. *Companies that move immediately and pair the best AI tools with top-performers will achieve a level of scale and precision that was previously impossible.*. The company is positioning itself to operate leaner as AI adoption accelerates across the industry. *Stay tuned to\u00a0**BitKE** on **AI crypto developments globally**.*.",
-      "url": "https://bitcoinke.io/2026/03/crypto-com-integrates-ai/",
-      "published_date": "Thu, 19 Mar 2026 12:00:28 GMT",
-      "score": 0.029760094,
-      "domain": "bitcoinke.io"
-    },
-    {
-      "title": "Captrust Financial Advisors Raises Stock Position in Taiwan Semiconductor Manufacturing Company Ltd. $TSM - MarketBeat",
-      "content": "Keysight: The Quiet Winner in the AI and Defense Spending Boom. Trump Planning to Use Public Law 63-43: Prepare Now (Ad). Insider Selling: CRWV, DELL & FANG See +$100M in 2026 Sales. After a 500% Rally, Wayfair's Pullback Could Be an Opportunity. Plus 68% share gains (Ad). Okta and CrowdStrike Could Be the Backbone of AI Security. Academy Sports Stock Sinks After Earnings: Buy the Dip or Beware? The gold chart Wall Street is terrified of\u2026 (Ad). Members of Congress Bought These 5 Stocks\u2014Should You? Why Meta's AI Chip Announcement Has Broadcom Investors Paying Attention. \u2192 SpaceX IPO Confirmed: Claim Your Stake Today  (From Brownstone Research) (Ad).",
-      "url": "https://www.marketbeat.com/instant-alerts/filing-captrust-financial-advisors-raises-stock-position-in-taiwan-semiconductor-manufacturing-company-ltd-tsm-2026-03-19/",
-      "published_date": "Thu, 19 Mar 2026 07:55:55 GMT",
-      "score": 0.027795622,
-      "domain": "marketbeat.com"
-    },
-    {
-      "title": "XCath Integrates NVIDIA Isaac for Healthcare to Advance Telerobotic Endovascular Systems - HIT Consultant",
-      "content": "* **The Partnership:** Medical device company XCath, which specializes in endovascular telerobotic systems, is integrating NVIDIA Isaac for Healthcare into its autonomous robotic platform. * **The \u201cDigital Twin\u201d Solution:** XCath is using NVIDIA\u2019s AI robotics platform to create comprehensive digital twins of its robot, its treatment devices, and human vasculature. This allows a surgeon to use pre-procedural imaging to virtually \u201crehearse\u201d a complex surgery on a patient\u2019s exact anatomy before the actual procedure begins. Using NVIDIA\u2019s AI robotics development platform, XCath is generating comprehensive virtual models of not just the robotic hardware, but of human vasculature. Before the surgeon in the \u201chub\u201d ever makes a physical move, they can virtually rehearse the aneurysm repair or thrombectomy on the patient\u2019s exact digital anatomy. *\u201cThis platform allows us to simulate thousands of surgical scenarios in the time it would take to run a single physical test, massively accelerating our AI training and robotic development cycles,\u201d noted Dr. James Tudor, Vice President of Artificial Intelligence at XCath.*.",
-      "url": "https://hitconsultant.net/2026/03/20/xcath-nvidia-isaac-digital-twin-telerobotic-stroke-surgery/",
-      "published_date": "Fri, 20 Mar 2026 02:00:00 GMT",
-      "score": 0.021125192,
-      "domain": "hitconsultant.net"
-    },
-    {
-      "title": "Heavy on Z applause. Light on Z details. - Politico",
-      "content": "As first reported by the New York Times last night, Mamdani\u2019s Office of Community Safety is starting off with a $260 million budget that draws from existing funding pots. In advancing that mission, Mamdani said his new office will lean on B-HEARD, an existing program launched under the de Blasio administration that dispatches psychiatric professionals in response to 911 calls about mental health emergencies. B-HEARD has been marred by funding and operational issues for years, and Mamdani said he\u2019s tasking Francois with adopting \u201cpolicy changes\u201d to the program to ensure it\u2019s no longer \u201ckneecapped\u201d and \u201cunderfunded.\u201d But he did not elaborate on those policy changes. \u201cWe have entered a period of great upheaval, a seismic shift unlike anything we\u2019ve seen since the Industrial Revolution \u2014 this time driven by a newer technology, artificial intelligence,\u201d Hochul said at the event hosted by the Association for a Better New York.",
-      "url": "https://www.politico.com/newsletters/new-york-playbook-pm/2026/03/19/heavy-on-z-applause-light-on-z-details-00836863",
-      "published_date": "Thu, 19 Mar 2026 21:16:04 GMT",
-      "score": 0.01665704,
-      "domain": "politico.com"
-    },
-    {
-      "title": "Indosat incorporates Nvidia\u2019s new Nemotron models into AI strategy - Developing Telecoms",
-      "content": "Earlier this week at its NVIDIA GTC 2026 event in San Jose, California, Nvidia announced it is expanding the Nemotron family with omni-understanding models across language, vision, voice and safety \u2013 which it said extends multimodal intelligence to help developers build specialized, agentic AI with natural conversations, complex reasoning and advanced visual capabilities. On Wednesday at the event, Indosat said it will combine Nemotron AI models with its national infrastructure and digital platforms to bring AI closer to everyday life in Indonesia, from classrooms and creative communities to businesses and public institutions. To support that ambition, Indosat said it\u2019s also building a distributed AI grid based on Nvidia\u2019s AI architecture that will transform its nationwide data centre and network infrastructure into the backbone of Indonesia\u2019s AI ecosystem. Indosat said that distributing AI computing capabilities across multiple locations will enables faster access to AI computing power for developers, enterprises, and communities, while also expanding opportunities for innovation beyond major urban centres.",
-      "url": "https://www.developingtelecoms.com/telecom-technology/enterprise-ecosystems/19994-indosat-incorporates-nvidias-new-nemotron-models-into-ai-strategy.html",
-      "published_date": "Fri, 20 Mar 2026 05:22:09 GMT",
-      "score": 0.014957087,
-      "domain": "developingtelecoms.com"
-    },
-    {
-      "title": "Perplexity launches consumer-focused AI health tool - Modern Healthcare",
-      "content": "# Perplexity launches consumer-focused AI health tool. * The artificial intelligence-enabled search engine announced the launch of Perplexity Health. * Perplexity Health will help users consolidate health data, including electronic health records. * Perplexity's announcement follows others from Amazon, Microsoft and OpenAI. Perplexity is making its debut on the consumer health market. Perplexity launches consumer-focused AI health tool. The tool is designed to provide individuals with personalized responses to health questions, using their medical records and other data. Providence explores sale of health plan. Dems\u2019 election-year health pitch targets insurers, Trump tax law. Perplexity launches consumer-focused AI health tool. Providence explores sale of health plan. Most blame Trump, GOP: poll. Staying current is easy with newsletters delivered straight to your inbox. ## See More in Health Tech. Perplexity launches consumer-focused AI health tool. Top digital health funding: Nitra lands $187M. Epic, GuardDog reach agreement in ongoing Health Gorilla lawsuit. You are currently opted-in You are currently opted-out Please select your preference.",
-      "url": "https://www.modernhealthcare.com/health-tech/mh-perplexity-health-ai-ehr-wearable-data/",
-      "published_date": "Thu, 19 Mar 2026 20:36:00 GMT",
-      "score": 0.01384861,
-      "domain": "modernhealthcare.com"
     },
     {
       "title": "Samsung to Invest Over $70 Billion in Bid for Edge in AI Chips Race - WSJ",
       "content": "# Samsung to Invest Over $70 Billion in Bid for Edge in AI Chips Race - WSJ. https://www.wsj.com/tech/samsung-to-invest-over-70-billion-in-bid-for-edge-in-ai-chips-race-cb337171. # Samsung to Invest Over $70 Billion in Bid for Edge in AI Chips Race. Samsung showcased advances in next-generation high-bandwidth memory for AI chips at Nvidia\u2019s AI conference.Kim Hong-Ji/Reuters. ### Nvidia-Backed AI Startup to Spend Billions on Korea Data Center to Combat China. ### Nvidia\u2019s CEO Projects $1 Trillion in AI Chip Sales as New Computing Era Begins. #### Israel Is Hunting Down Iranian Regime Members in Their Hideouts, One by One. Image 12: Banksy\u2019s Identity Has Been Revealed. Image 13: Russia Is Sharing Satellite Imagery and Drone Technology With Iran. Image 14: How China Is Quietly Helping an Isolated Iran Survive. Image 15: Gulf States Want the U.S. to Cripple Iran\u2019s Regime Before Ending the War. Image 16: Why the SAVE America Act . Image 17: America Bombs Iran, and Zelensky Suddenly Holds Aces.",
       "url": "https://www.wsj.com/tech/samsung-to-invest-over-70-billion-in-bid-for-edge-in-ai-chips-race-cb337171?gaa_at=eafs&gaa_n=AWEtsqcick9jDUWyznHL4_eMWyPPkFH3rGg00XIDakgx-_SYqHHgggJ2ooaT&gaa_ts=69bbd4e5&gaa_sig=136Vb4OiL1i8NYra0hAEd3UQiTEz5VtrJUJUg9PKSQ4mv2FKkyrpeYnE4DW61Z5lyB71aVwsQFuF5nv_Bn5Q0Q%3D%3D",
       "published_date": "Thu, 19 Mar 2026 09:27:00 GMT",
-      "score": 0.01048909,
+      "score": 0.12224026,
       "domain": "wsj.com"
     },
     {
-      "title": "Cantor Fitzgerald L. P. Sells 617,979 Shares of Cipher Mining Inc. $CIFR - MarketBeat",
-      "content": "Keysight: The Quiet Winner in the AI and Defense Spending Boom. Plus 68% share gains (Ad). Insider Selling: CRWV, DELL & FANG See +$100M in 2026 Sales. After a 500% Rally, Wayfair's Pullback Could Be an Opportunity. The gold chart Wall Street is terrified of\u2026 (Ad). Okta and CrowdStrike Could Be the Backbone of AI Security. Academy Sports Stock Sinks After Earnings: Buy the Dip or Beware? Elon Musk already made me a \u201cwealthy man\u201d (Ad). Members of Congress Bought These 5 Stocks\u2014Should You? Why Meta's AI Chip Announcement Has Broadcom Investors Paying Attention. \u2192 \u201cFed Proof\u201d Your Bank Account with THESE 4 Simple Steps  (From Weiss Ratings) (Ad).",
-      "url": "https://www.marketbeat.com/instant-alerts/filing-cantor-fitzgerald-l-p-sells-617979-shares-of-cipher-mining-inc-cifr-2026-03-19/",
-      "published_date": "Thu, 19 Mar 2026 08:32:44 GMT",
-      "score": 0.010169657,
-      "domain": "marketbeat.com"
+      "title": "AgriFood Signals: Solugen nabs $36m for nitrogen fertilizer, Corteva & Resurrect Bio partner, the 'Wikipedia' of farming - AgFunderNews",
+      "content": "# AgriFood Signals: Solugen nabs $36m for nitrogen fertilizer, Corteva & Resurrect Bio partner, the \u2018Wikipedia\u2019 of farming. #### **Funding news**. \ud83c\udde8\ud83c\udde6 Solugen raises $50M to scale organic nitrogen fertilizer production in Canada *iGrow News*. \ud83c\uddfa\ud83c\uddf8 Precision spraying startup AgZen nets $10m Series B. \ud83c\uddee\ud83c\uddf3 Peak XV joins $6.3m pre-series A for India\u2019s Newtrace *Tech in Asia*. \ud83c\uddfa\ud83c\uddf8 MISUMI partners with Oishii to supply Fictiv automation for vertical farms *The Robot Report*. \ud83c\uddfa\ud83c\uddf8 Corteva partners with Resurrect Bio to use AI gene editing to develop disease-resistant corn *AgTech Navigator*. \ud83c\uddfa\ud83c\uddf8 Ingredion leverages AI to advance ingredient discovery *Food Dive*. #### **People news**. \ud83c\uddfa\ud83c\uddf8 Carbon Robotics appoints chief financial officer, announces significant growth milestone *Business Wire*. #### **Other news**. \ud83c\udde8\ud83c\udded Syngenta builds world-leading research center for agricultural bioscience \u2013 powered by advanced technology and AI *Agribusiness Global*. #### \ud83c\udfa5 Ag\u2019s new toolkit: AI, genomics, and robotics converge at World Agri-Tech.",
+      "url": "https://agfundernews.com/agrifood-signals-solugen-nabs-36m-for-nitrogen-fertilizer-corteva-resurrect-bio-partner-the-wikipedia-of-farming",
+      "published_date": "Thu, 19 Mar 2026 19:04:14 GMT",
+      "score": 0.1195625,
+      "domain": "agfundernews.com"
     },
     {
-      "title": "Brazil finance minister readies run for Sao Paulo governor - TradingView",
-      "content": "* Image 5 Quartr VLE: Robust 2025 results: high production, strong cash flow, and strategic growth initiatives. * Image 6 Quartr Marfrig Global Foods: Record revenue, robust margins, and synergy gains position the company for strong 2026 growth. * Image 7 Quartr IMP: Strong PGM prices, ESG leadership, and hydrogen market growth drive future-focused strategy. * Image 8 Quartr AD: Growth strategy drives digital innovation, efficiency, and U.S. market expansion. * Image 10 Quartr GNK: Strong results, low leverage, and high dividends position the fleet for growth and resilience. * Image 12 Quartr UTDI: Revenue, EBITDA, and EPS up; AI and international growth drive optimism for future performance. * Image 13 Quartr BFRI: Record revenue, improved margins, and clinical progress set up strong 2026 growth. * Image 15 Quartr VPG: Organizational changes and strong demand drive growth in robotics, AI, and precision sensing. * Image 16 Dow Jones Newswires Sign in to read exclusive news.",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4061A6:0-brazil-finance-minister-readies-run-for-sao-paulo-governor/",
-      "published_date": "Thu, 19 Mar 2026 15:14:58 GMT",
-      "score": 0.008061991,
-      "domain": "tradingview.com"
+      "title": "Heavy on Z applause. Light on Z details. - Politico",
+      "content": "As first reported by the New York Times last night, Mamdani\u2019s Office of Community Safety is starting off with a $260 million budget that draws from existing funding pots. In advancing that mission, Mamdani said his new office will lean on B-HEARD, an existing program launched under the de Blasio administration that dispatches psychiatric professionals in response to 911 calls about mental health emergencies. B-HEARD has been marred by funding and operational issues for years, and Mamdani said he\u2019s tasking Francois with adopting \u201cpolicy changes\u201d to the program to ensure it\u2019s no longer \u201ckneecapped\u201d and \u201cunderfunded.\u201d But he did not elaborate on those policy changes. \u201cWe have entered a period of great upheaval, a seismic shift unlike anything we\u2019ve seen since the Industrial Revolution \u2014 this time driven by a newer technology, artificial intelligence,\u201d Hochul said at the event hosted by the Association for a Better New York.",
+      "url": "https://www.politico.com/newsletters/new-york-playbook-pm/2026/03/19/heavy-on-z-applause-light-on-z-details-00836863",
+      "published_date": "Thu, 19 Mar 2026 21:16:04 GMT",
+      "score": 0.115730874,
+      "domain": "politico.com"
     },
     {
       "title": "Talkdesk: Pedro Andrade on AI as a Digital Workforce in the Modern Contact Center, Podcast - Telecom Reseller / Technology Reseller News",
       "content": "* [[ March 19, 2026 ]   Cyara: Amitha Pulijala on AI-Powered Customer Journey Assurance, Podcast   AI](https://telecomreseller.com/2026/03/19/cyara-amitha-pulijala-on-ai-powered-customer-journey-assurance-podcast/? * [[ March 19, 2026 ]   Talkdesk: Pedro Andrade on AI as a Digital Workforce in the Modern Contact Center, Podcast   AI](https://telecomreseller.com/2026/03/19/talkdesk-pedro-andrade-on-ai-as-a-digital-workforce-in-the-modern-contact-center-podcast/? amp \"Talkdesk: Pedro Andrade on AI as a Digital Workforce in the Modern Contact Center, Podcast\"). # Talkdesk: Pedro Andrade on AI as a Digital Workforce in the Modern Contact Center, Podcast. March 19, 2026 AI, Contact Center, CX Customer Experience, Daily Update eBulletin, Enterprise Connect, Moshe Beauford, Podcasts, SR 3-22 original, Workforce Management. Pedro Andrade, Vice President of AI at Talkdesk, spoke with Moshe Beauford of Technology Reseller News during the Enterprise Connect conference about how artificial intelligence is evolving from simple automation into a true digital workforce within contact centers. The conversation also highlighted how generative AI is already handling a significant share of customer interactions in many contact centers. June 4, 2024 AI, CX Customer Experience, Industry News, Market News, Press Releases, Products & Services, Technology Rocket.",
       "url": "https://telecomreseller.com/2026/03/19/talkdesk-pedro-andrade-on-ai-as-a-digital-workforce-in-the-modern-contact-center-podcast/?amp",
       "published_date": "Thu, 19 Mar 2026 17:00:45 GMT",
-      "score": 0.0076658744,
+      "score": 0.11543139,
       "domain": "telecomreseller.com"
     },
     {
-      "title": "Crypto.com lays off 12% of workforce in latest company to cite AI in job cuts - CNBC",
-      "content": "# Crypto.com lays off 12% of workforce in latest company to cite AI in job cuts. * Crypto.com laid off 12% of its employees as the company embraces artificial intelligence. * A growing number of companies have cited AI for mass layoffs as CEOs rethink what kinds of jobs their firms need. Cryptocurrency trading platform Crypto.com announced Thursday that it is laying off 12% of its staff as the company integrates artificial intelligence. \"We are joining the list of companies integrating enterprise-wide AI. \"As part of this step, we have also made a targeted ~12% workforce reduction of roles that do not adapt in our new world,\" he added, saying the new structure prepares the company for \"continued success.\". The cryptocurrency platform's layoffs come as a growing number of companies cite AI for mass workforce reductions. Intelligence tools have changed what it means to build and run a company,\" CEO Jack Dorsey wrote in the announcement to shareholders.",
-      "url": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html",
-      "published_date": "Thu, 19 Mar 2026 14:12:07 GMT",
-      "score": 0.0065388246,
-      "domain": "cnbc.com"
+      "title": "Why Meta's Moltbook Acquisition Changes All 03/11/2026 - MediaPost",
+      "content": "# Why Meta's Moltbook Acquisition Changes All. If you think agentic AI agents will change the web, just. Meta Platforms on Tuesday acquired Moltbook, the internet forum launched in January 2026 for artificial intelligence (AI) agents, imitating Reddit's format, where humans. Some might say it now owns and controls the bot social graph -- the infrastructure where AI agents verify the. became one of the first partners to pilot a new AI agent infrastructure launched today from FreeWheel, a Comcast company. BrightEdge also introduced \u201cAI Agent Insights,\u201d a new capability that gives brands visibility into how AI agents interact with their websites. AI Agent Insights help marketers understand the AI systems visiting their digital properties, what they do, and where they encounter technical friction, including blocked pages, broken paths, and. Combined, AI Hyper Cube and AI Agent Insights give organizations an external view of how AI platforms represent. their brands and an internal view of how AI agents access and experience their digital presence.",
+      "url": "https://www.mediapost.com/publications/article/413407/why-metas-moltbook-acquisition-changes-all.html?edition=141957",
+      "published_date": "Thu, 19 Mar 2026 15:50:27 GMT",
+      "score": 0.11101954,
+      "domain": "mediapost.com"
     },
     {
-      "title": "Hacker says they compromised millions of confidential police tips - iTnews",
-      "content": "## OpenAI to buy Python toolmaker Astral ## Hacker says they compromised millions of confidential police tips ## NAB readies to scale AI-based customer interaction ## Metcash brings AI search to its B2B marketplace ## RACV sets data foundations to underpin AI in customer channels. In a statement posted online, the hacker - who \u200cused the name \"Internet Yiff Machine\" - said they \u200chad \u200cbroken into tip intelligence platform P3 \u200cGlobal Intel, an arm of safety \u2060company Navigate360, and stolen 93 gigabytes of data. In a statement, the site's \u200cfounder, Emma \u2060Best, said the data \"provides \u200bexcruciating detail\" on a tip-collection system\u00a0that \"seeks to make everyone an informant.\". 5 reasons to adopt a mobile first security strategy Uncomplicate IT Service Delivery with AI Agents Getting ahead of the tech: what\u2019s next for Australian organisations in digital transformation Fintech compliance made fast and secure How to evaluate SIEM solutions Safeguarding your future Get a demo Download guide.",
-      "url": "https://www.itnews.com.au/news/hacker-says-they-compromised-millions-of-confidential-police-tips-624447",
-      "published_date": "Thu, 19 Mar 2026 19:36:00 GMT",
-      "score": 0.006241259,
-      "domain": "itnews.com.au"
-    },
-    {
-      "title": "Crypto.com announced the integration of AI and a 12% workforce reduction - incrypted",
-      "content": "# Crypto.com announced the integration of AI and a 12% workforce reduction. * *Crypto.com is rolling out artificial intelligence across the entire company.*. Crypto exchange Crypto.com is rolling out AI-powered solutions across the entire company and has simultaneously cut about 12% of its staff. > We are joining the list of companies integrating enterprise-wide AI. Companies that move immediately and pair the best AI tools with top-performers will achieve a level of\u2026. > \u2014 Kris | ai.com (@kris) March 19, 2026. According to him, companies that do not integrate AI immediately will \u201cfail,\u201d while those that move slowly will be \u201cleft behind.\u201d He added that pairing AI tools with high-performing teams will enable a level of scale and precision that was previously impossible. According to him, if the reason for the cuts is cost reduction, the company should say so directly, rather than tying the layoffs to AI development.",
-      "url": "https://incrypted.com/en/crypto-com-announced-the-integration-of-ai-and-a-12-workforce-reduction/",
-      "published_date": "Thu, 19 Mar 2026 11:38:01 GMT",
-      "score": 0.0060035954,
-      "domain": "incrypted.com"
+      "title": "Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI - mezha.net",
+      "content": "### Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI. ### Trump praised Japan PM as she pledged to support security in the Strait of Hormuz. ### Zelensky warns Iranian strikes threaten global stability, offers Ukraine for joint security. # Jeff Bezos plans 100 billion dollar fund to buy manufacturers and modernize them with AI. According to sources, Jeff Bezos is considering creating a fund totaling around $100 billion, which would acquire manufacturing companies and modernize them using artificial intelligence. Prometheus began with funding of $6.2 billion and focuses on developing advanced AI models to enhance manufacturing efficiency and engineering processes in aerospace, automotive, and other sectors. The new fund is intended to support this mission by acquiring companies that will subsequently implement these Prometheus models. * Rivian launches Mind Robotics, a new industrial AI and robotics spin-off focused on transforming operations with advanced technology and $110 million in seed funding.",
+      "url": "https://mezha.net/eng/bukvy/jeff_bezos_plans/",
+      "published_date": "Thu, 19 Mar 2026 22:36:34 GMT",
+      "score": 0.10481607,
+      "domain": "mezha.net"
     }
   ]
 }
