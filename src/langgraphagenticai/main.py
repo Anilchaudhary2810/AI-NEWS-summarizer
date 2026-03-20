@@ -21,10 +21,15 @@ def load_langgraph_agenticai_app():
         st.error("Error: Failed to load user input from the UI.")
         return
     
+    selected_usecase = user_input.get("selected_usecase")
+
     # Text input for user message
     if st.session_state.IsFetchButtonClicked:
-        user_message = st.session_state.timeframe 
-    else :
+        user_message = st.session_state.timeframe
+        st.session_state.IsFetchButtonClicked = False
+    elif selected_usecase == "AI News":
+        user_message = None
+    else:
         user_message = st.chat_input("Enter your message:")
 
     if user_message:
@@ -50,7 +55,12 @@ def load_langgraph_agenticai_app():
             try:
                  graph=graph_builder.setup_graph(usecase)
                  print(user_message)
-                 DisplayResultStreamlit(usecase,graph,user_message).display_result_on_ui()
+                 DisplayResultStreamlit(
+                     usecase=usecase,
+                     graph=graph,
+                     user_message=user_message,
+                     user_controls=user_input
+                 ).display_result_on_ui()
             except Exception as e:
                  st.error(f"Error: Graph set up failed- {e}")
                  return
